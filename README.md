@@ -12,7 +12,7 @@ One line in which the robot vacuum explains what happened to the sock: it did no
 node main.ts
 ```
 
-Writes the line to `/output/entry.txt` (113 characters, one line, deterministic).
+Writes the line to `/output/entry.txt` (111 characters, one line, deterministic).
 
 ---
 
